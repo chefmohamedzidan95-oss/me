@@ -1,0 +1,7 @@
+{
+    "telegram_token": "5872400165:AAGvEZCJhCZi0gij2rzmJIhToPgET2kDkpQ",
+    "base_url": "https://a.qfilm.tv",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "max_search_results": 10,
+    "request_timeout": 30
+}
